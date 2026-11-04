@@ -283,4 +283,5 @@ vendor.cam.hw.framesync.on=0
 vendor.sec.rild.libpath=/vendor/lib64/libsec-ril.so
 vendor.wifi_driver_ver=SC2355_Marlin3_Lite_1.0.0
 vendor.wifi_fw_ver=MARLIN3_20A_W22.23.3
+ro.hardware.egl=mali
 
