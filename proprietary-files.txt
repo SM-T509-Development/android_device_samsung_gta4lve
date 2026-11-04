@@ -320,13 +320,7 @@ vendor/lib/vendor.samsung.hardware.health@2.0.so
 vendor/lib64/vendor.samsung.hardware.health@2.0.so
 
 # Keymaster
-vendor/bin/hw/android.hardware.keymaster@4.0-service
-vendor/etc/init/android.hardware.keymaster@4.0-service.rc
 vendor/lib64/libgrdm.so
-vendor/lib64/libkeymaster4.so
-vendor/lib64/libkeymaster4_1support.so
-vendor/lib64/libkeymaster_helper.so
-vendor/lib64/libskeymaster4device.so
 vendor/lib64/libteec.so
 
 # Local time

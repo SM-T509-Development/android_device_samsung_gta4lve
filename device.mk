@@ -29,6 +29,12 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 # Product characteristics
 PRODUCT_CHARACTERISTICS := tablet
 
+# Keymaster
+PRODUCT_PACKAGES += \
+    android.hardware.keymaster@4.0-service \
+    libkeymaster_messages.vendor \
+    libkeymaster_portable.vendor
+
 # Rootdir
 PRODUCT_PACKAGES += \
     log_to_csv.sh \
