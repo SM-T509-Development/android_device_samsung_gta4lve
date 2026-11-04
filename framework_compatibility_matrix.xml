@@ -279,4 +279,24 @@
         <instance>default</instance>
     </interface>
 </hal>
+<hal format="hidl">
+    <name>vendor.samsung.hardware.bluetooth.audio</name>
+    <version>2.1</version>
+    <interface>
+        <name>ISehBluetoothAudioProvidersFactory</name>
+        <instance>default</instance>
+        </interface>
+    </hal>
+<hal format="hidl">
+    <name>vendor.sprd.hardware.athuaqin</name>
+    <version>1.0</version>
+    <interface>
+        <name>IAthuaqin4AP</name>
+        <instance>default</instance>
+        </interface>
+        <interface>
+            <name>IAthuaqin4ENGPC</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>
