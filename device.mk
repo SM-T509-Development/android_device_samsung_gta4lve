@@ -144,6 +144,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.light-service.samsung
 
+# Shims
+PRODUCT_PACKAGES += \
+    libui_shim.vendor
+
 # Rootdir
 PRODUCT_PACKAGES += \
     log_to_csv.sh \
