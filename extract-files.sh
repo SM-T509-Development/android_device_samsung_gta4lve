@@ -24,6 +24,36 @@ if [ ! -f "${HELPER}" ]; then
 fi
 source "${HELPER}"
 
+# Blob fixups
+function blob_fixup() {
+    case "${1}" in
+        *hwcomposer.ums512.so)
+            [ -z "${2}" ] && return 0
+
+            "${PATCHELF}" --add-needed \
+                "libui_shim.so" \
+                "${2}"
+            ;;
+
+        vendor/bin/hw/android.hardware.graphics.composer@2.1-service)
+            [ -z "${2}" ] && return 0
+
+            "${PATCHELF}" --replace-needed \
+                "android.hardware.graphics.composer@2.1-resources.so" \
+                "android.hardware.graphics.composer@2.1-v30.so" \
+                "${2}"
+            ;;
+
+        *android.hardware.audio@6.0-impl.so|*android.hardware.audio@2.0-impl.so)
+            [ -z "${2}" ] && return 0
+
+            "${PATCHELF}" --add-needed \
+                "libmedia_helper-v30.so" \
+                "${2}"
+            ;;
+    esac
+}
+
 # Default to sanitizing the vendor folder before extraction
 CLEAN_VENDOR=true
 
