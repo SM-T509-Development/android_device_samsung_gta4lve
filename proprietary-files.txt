@@ -238,12 +238,6 @@ vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml
 -vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 -vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 
-# Wi-Fi
--vendor/bin/hw/hostapd
--vendor/bin/hw/wpa_supplicant
-vendor/etc/init/android.hardware.wifi.supplicant-service.rc
-vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml
-
 # Wi-Fi configs
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant.conf
@@ -415,7 +409,6 @@ vendor/etc/init/factorybsp_service.rc
 vendor/etc/init/factorybsp_service_sprd.rc
 vendor/etc/init/factorytest.rc
 vendor/etc/init/grdm_hal.default.rc
-vendor/etc/init/hostapd.android.rc
 vendor/etc/init/init.gps.rc
 vendor/etc/init/init.leddrv.rc
 vendor/etc/init/init.md.rc

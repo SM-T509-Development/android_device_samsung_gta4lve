@@ -127,6 +127,8 @@ PRODUCT_PACKAGES += \
 # Wi-Fi
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
+    hostapd \
+    wpa_supplicant
 
 # OMX
 PRODUCT_PACKAGES += \
