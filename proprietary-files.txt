@@ -261,6 +261,10 @@ vendor/app/anc_face_unlock/panorama_anc
 -vendor/bin/hw/vendor.sprd.hardware.network@1.0-service
 -vendor/bin/hw/vendor.sprd.hardware.thermal@2.0-service
 -vendor/bin/hw/vendor.sprd.hardware.wcn@1.0-service
+-vendor/lib64/hw/vendor.sprd.hardware.wcn@1.0-impl.so
+-vendor/lib/hw/vendor.sprd.hardware.wcn@1.0-impl.so
+-vendor/lib64/libwcn-vendor.so
+-vendor/lib/libwcn-vendor.so
 vendor/bin/power/backlight/readme
 vendor/bin/power/cpu/dvfs/readme
 -vendor/bin/power/cpu/fix_freq/fix_cpu_freq
