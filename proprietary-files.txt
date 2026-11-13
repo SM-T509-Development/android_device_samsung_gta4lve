@@ -684,8 +684,15 @@ vendor/firmware/warp_cadence.bin
 -vendor/lib64/vendor.samsung.hardware.miscpower@2.0.so
 -vendor/lib64/vendor.samsung.hardware.security.drk@2.0.so
 -vendor/lib64/vendor.samsung.hardware.sysinput@1.0.so
+-vendor/lib64/libengbt.so
+-vendor/lib64/libbt-sprd_suite.so
+-vendor/lib/libbt-sprd_suite.so
 -vendor/lib64/vendor.sprd.hardware.connmgr@1.0.so
+-vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
+-vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
 -vendor/lib64/vendor.sprd.hardware.cplog_connmgr@1.0.so
+-vendor/lib64/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
+-vendor/lib/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 -vendor/lib64/vendor.sprd.hardware.cplog_svc@1.0.so
 -vendor/lib64/vendor.sprd.hardware.log@1.0.so
 -vendor/lib64/vendor.sprd.hardware.network@1.0.so
