@@ -411,7 +411,6 @@ vendor/etc/init/factorytest.rc
 vendor/etc/init/grdm_hal.default.rc
 vendor/etc/init/init.gps.rc
 vendor/etc/init/init.leddrv.rc
-vendor/etc/init/init.md.rc
 vendor/etc/init/init.ramplus.rc
 vendor/etc/init/init.sprd_flash.rc
 vendor/etc/init/init.sprd_vdsp.rc

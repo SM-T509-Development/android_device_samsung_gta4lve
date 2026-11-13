@@ -77,6 +77,13 @@ prebuilt_etc {
     vendor: true,
 }
 
+prebuilt_etc {
+    name: "init.md.rc",
+    src: "etc/init.md.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
 // fstab
 prebuilt_etc {
     name: "fstab.P15945AA1",

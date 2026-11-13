@@ -190,6 +190,7 @@ PRODUCT_PACKAGES += \
     init.recovery.P15945AA1.rc \
     init.recovery.common.rc \
     init.recovery.samsung.rc \
+    init.md.rc \
     ueventd.P15945AA1.rc \
 
 PRODUCT_COPY_FILES += \
