@@ -95,11 +95,11 @@ on early-boot
     chmod 0664 /sys/class/display/dispc0/irq_register
     chmod 0664 /sys/class/display/dispc0/irq_unregister
     chmod 0664 /sys/class/display/panel0/esd_check_enable
-    chmod 0664 /sys/class/backlight/sprd_backlight/brightness
+    chmod 0664 /sys/class/backlight/panel/brightness
     chown cameraserver system /sys/class/display/dispc0/bg_color
     chown cameraserver system /sys/class/display/dispc0/refresh
     chown cameraserver system /sys/class/display/dispc0/disable_flip
-    chown system system /sys/class/backlight/sprd_backlight/brightness
+    chown system system /sys/class/backlight/panel/brightness
     chown system system /sys/class/display/dphy0/hop
     chown system system /sys/class/display/dphy0/ssc
     chown system system /sys/class/display/panel0/name
@@ -128,8 +128,8 @@ on early-boot
     chown system system /sys/class/display/dispc0/PQ/scl
     chown system system /sys/class/display/dispc0/PQ/enable
     chown system system /sys/class/display/dispc0/PQ/disable
-    chown system system /sys/class/backlight/sprd_backlight/brightness
-    chown system system /sys/class/backlight/sprd_backlight/max_brightness
+    chown system system /sys/class/backlight/panel/brightness
+    chown system system /sys/class/backlight/panel/max_brightness
 
 on boot
 #for display disable_flip file
@@ -152,7 +152,7 @@ on early-boot
     chmod 0660 /sys/class/display/dispc0/bg_color
     chmod 0660 /sys/class/display/dispc0/refresh
     chmod 0660 /sys/class/display/dispc0/disable_flip
-    chmod 0664 /sys/class/backlight/sprd_backlight/brightness
+    chmod 0664 /sys/class/backlight/panel/brightness
 
     chown system system /sys/class/display/dphy0/hop
     chown system system /sys/class/display/dphy0/ssc
@@ -163,8 +163,8 @@ on early-boot
     chown cameraserver system /sys/class/display/dispc0/refresh
     chown cameraserver system /sys/class/display/dispc0/disable_flip
 
-    chown system system /sys/class/backlight/sprd_backlight/brightness
-    chown system system /sys/class/backlight/sprd_backlight/max_brightness
+    chown system system /sys/class/backlight/panel/brightness
+    chown system system /sys/class/backlight/panel/max_brightness
     chown system system /dev/iq_mem
     chown system system /sys/devices/sprd-adf/dispc0/dynamic_pclk
     chown system system /sys/devices/sprd-adf/dispc0/dynamic_mipi_clk
