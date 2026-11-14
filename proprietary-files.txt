@@ -238,6 +238,13 @@ vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml
 -vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 -vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 
+# Wi-Fi
+-vendor/bin/hw/android.hardware.wifi@1.0-service
+vendor/etc/init/android.hardware.wifi@1.0-service.rc
+vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml
+-vendor/lib64/libwifi-hal.so
+-vendor/lib/libwifi-hal.so
+
 # Wi-Fi configs
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant.conf
