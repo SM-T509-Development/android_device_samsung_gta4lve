@@ -648,7 +648,6 @@ vendor/etc/public.libraries.txt
 vendor/etc/public.libraries.txt.backup
 vendor/etc/pwctl_config.xml
 vendor/etc/scenario.conf
-vendor/etc/sensor_config.xml
 vendor/etc/slog_modem.conf
 vendor/etc/slog_modem_autotest.conf
 vendor/etc/slog_modem_cali.conf

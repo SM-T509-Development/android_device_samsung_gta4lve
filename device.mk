@@ -144,6 +144,10 @@ PRODUCT_PACKAGES += \
     libyuv.vendor \
     libjpeg.vendor
 
+# Camera configuration
+PRODUCT_PACKAGES += \
+    sensor_config.xml
+
 # OMX
 PRODUCT_PACKAGES += \
     android.hardware.media.omx@1.0-service
