@@ -48,8 +48,6 @@ vendor/etc/usb_audio_policy_configuration.xml
 vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc
 
 # Camera
--vendor/bin/hw/android.hardware.camera.provider@2.4-service
-vendor/etc/init/android.hardware.camera.provider@2.4-service.rc
 -vendor/lib/libBokeh2Frames.so
 -vendor/lib/libDefog.so
 -vendor/lib/libDualCam_OnliCalib.so
