@@ -27,7 +27,7 @@ source "${HELPER}"
 # Blob fixups
 function blob_fixup() {
     case "${1}" in
-        *hwcomposer.ums512.so)
+        *hwcomposer.ums512.so|*camera.ums512.so)
             [ -z "${2}" ] && return 0
 
             "${PATCHELF}" --add-needed \

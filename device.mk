@@ -137,6 +137,13 @@ PRODUCT_PACKAGES += \
     libkeystore-wifi-hidl \
     libwifi-system-iface.vendor
 
+# Camera
+PRODUCT_PACKAGES += \
+    android.hardware.camera.provider-service.samsung \
+    libjsoncpp.vendor \
+    libyuv.vendor \
+    libjpeg.vendor
+
 # OMX
 PRODUCT_PACKAGES += \
     android.hardware.media.omx@1.0-service
