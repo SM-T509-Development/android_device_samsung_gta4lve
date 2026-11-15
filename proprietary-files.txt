@@ -13,12 +13,19 @@ vendor/etc/init/android.hardware.audio.service.rc
 -vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
 vendor/lib64/android.hardware.audio.common@2.0-util.so
 vendor/lib/android.hardware.audio.common@6.0-util.so
+-vendor/lib64/vendor.sprd.hardware.radio@1.0.so
+-vendor/lib/vendor.sprd.hardware.radio@1.0.so
+-vendor/lib/libalsa_utils.so
 -vendor/lib/hw/audio.primary.ums512.so
 -vendor/lib/libunisocpreprocessing.so
 -vendor/lib/libtinycompress_util.so
 -vendor/lib/libaudiomiscctl.so
 -vendor/lib/libaudiodump.so
 
+# Audio Firmware
+vendor/firmware/dsp_vbc
+vendor/firmware/audio_structure
+vendor/firmware/cvs
 
 # Audio (FX modules)
 -vendor/lib/libHMT.so
