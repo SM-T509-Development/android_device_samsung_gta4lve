@@ -58,6 +58,15 @@ PRODUCT_PACKAGES += \
     android.hardware.thermal@1.0.vendor \
     android.hardware.biometrics.face@1.0.vendor \
     android.hardware.media.c2@1.0.vendor \
+    android.hardware.media.c2@1.1.vendor \
+    libcodec2.vendor \
+    android.hardware.media.c2@1.1.vendor \
+    libstagefright_bufferpool@2.0.1.vendor \
+    libstagefright_bufferqueue_helper.vendor \
+    libhidlmemory.vendor \
+    libgui.vendor \
+    libion.vendor \
+    android.hidl.memory.token@1.0.vendor \
     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.camera.common@1.0.vendor \
     android.hardware.camera.device@1.0.vendor \
