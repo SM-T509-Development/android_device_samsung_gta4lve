@@ -878,6 +878,18 @@ vendor/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc
 -vendor/lib64/hw/vendor.samsung.hardware.gnss@2.0-impl.so
 -vendor/lib64/hw/gps.default.so
 -vendor/lib/hw/gps.default.so
+-vendor/lib64/libgnssmgt.so
+-vendor/lib/libgnssmgt.so
+-vendor/lib/liblcsmgt.so
+-vendor/lib64/liblcsmgt.so
+-vendor/lib/liblcswbxml2.so
+-vendor/lib64/liblcswbxml2.so
+-vendor/lib/libsupl.so
+-vendor/lib64/libsupl.so
+-vendor/lib/liblcscp.so
+-vendor/lib64/liblcscp.so
+-vendor/lib/liblcsagent.so
+-vendor/lib64/liblcsagent.so
 
 # Enhance Configs
 -vendor/etc/enhance/3d_lut.xml
