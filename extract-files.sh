@@ -35,6 +35,18 @@ function blob_fixup() {
                 "${2}"
             ;;
 
+        vendor/bin/hw/samsung.software.media.c2@1.0-service)
+            [ -z "${2}" ] && return 0
+
+            "${PATCHELF}" --add-needed \
+                "libui_shim.so" \
+                "${2}"
+
+            "${PATCHELF}" --add-needed \
+                "libbinder.so" \
+                "${2}"
+            ;;
+
         vendor/bin/hw/android.hardware.graphics.composer@2.1-service)
             [ -z "${2}" ] && return 0
 
