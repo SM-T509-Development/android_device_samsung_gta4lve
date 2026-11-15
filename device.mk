@@ -48,7 +48,6 @@ PRODUCT_PACKAGES += \
     libtinyxml \
     android.hardware.graphics.composer@2.1.vendor \
     android.hardware.graphics.mapper@4.0.vendor \
-    libcodec2_hidl@1.1.vendor \
     libavservices_minijail_vendor \
     android.hardware.bluetooth@1.1.vendor \
     android.hardware.cas@1.0.vendor \

@@ -275,9 +275,6 @@ vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml
 # Keymaster
 -vendor/lib64/libgrdm.so
 
-# Media
--vendor/lib64/libSecC2ComponentStore.so
-
 # Media (Dolby)
 vendor/etc/dolby/dax-default.xml
 
@@ -287,11 +284,11 @@ vendor/etc/media_codecs_c2.xml
 vendor/etc/media_codecs_c2_sec.xml
 vendor/etc/media_codecs_c2_sec_ape.xml
 vendor/etc/media_codecs_c2_sec_qcp.xml
+vendor/etc/media_codecs_performance_c2.xml
 vendor/etc/media_codecs_dolby_audio.xml
 vendor/etc/media_codecs_google_audio.xml
 vendor/etc/media_codecs_google_telephony.xml
 vendor/etc/media_codecs_performance.xml
-vendor/etc/media_codecs_performance_c2.xml
 vendor/etc/media_profiles_V1_0.xml
 vendor/etc/media_profiles_turnkey.xml
 
@@ -335,7 +332,7 @@ vendor/etc/wifi/wpa_supplicant.conf
 vendor/app/anc_face_unlock/anc_model_file
 vendor/app/anc_face_unlock/panorama_anc
 -vendor/bin/hw/interfaces.factoryInterface@1.0-service
--vendor/bin/hw/samsung.software.media.c2@1.0-service
+
 -vendor/bin/hw/vendor.samsung.hardware.hqm@1.0-service
 -vendor/bin/hw/vendor.samsung.hardware.miscpower@2.0-service
 -vendor/bin/hw/vendor.samsung.hardware.security.drk@2.0-service
@@ -516,7 +513,6 @@ vendor/etc/init/nhMonitorCtrl.rc
 vendor/etc/init/phasecheckserver.rc
 vendor/etc/init/refnotify.rc
 vendor/etc/init/rpmbserver_androidr.rc
-vendor/etc/init/samsung.software.media.c2@1.0-service.rc
 vendor/etc/init/slogmodem_vendor.rc
 vendor/etc/init/srtd.rc
 vendor/etc/init/storageproxyd_androidr_gp.rc
@@ -582,15 +578,12 @@ vendor/etc/otpdata/sell_aft_cali.txt
 vendor/etc/otpdata/spw_input_parameters_values.txt
 vendor/etc/seccomp_policy/mediaextractor.policy
 vendor/etc/seccomp_policy/mediaextractor_sec.policy
-vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy
-vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy
 vendor/etc/secnvm/k250a_00000200.img
 vendor/etc/stability/std.mp3
 vendor/etc/sysconfig/partner-apex-vendor-allowlist.xml
 vendor/etc/tf_models/PortraitSegHP.tflite
 vendor/etc/tf_models/PortraitSegLP.tflite
 vendor/etc/vintf/manifest/manifest.xml
-vendor/etc/vintf/manifest/sec_c2_manifest_default.xml
 vendor/etc/vintf/manifest/vendor.samsung.hardware.hqm@1.0-manifest.xml
 vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi.hostapd.xml
 vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi@2.0-service.xml
@@ -835,6 +828,20 @@ vendor/usr/idc/synaptics_dsx_i2c.idc
 vendor/usr/keylayout/adaptive_ts.kl
 vendor/usr/keylayout/gpio-keys.kl
 vendor/ueventd.rc
+
+# C2
+-vendor/bin/hw/samsung.software.media.c2@1.0-service
+vendor/etc/init/samsung.software.media.c2@1.0-service.rc
+vendor/etc/vintf/manifest/sec_c2_manifest_default.xml
+vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy
+vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy
+-vendor/lib64/libSecC2ComponentStore.so
+vendor/lib64/libcodec2_hidl@1.0.so
+vendor/lib/libcodec2_hidl@1.0.so
+vendor/lib64/libcodec2_hidl@1.1.so
+vendor/lib/libcodec2_hidl@1.1.so
+vendor/lib64/libcodec2_vndk.so
+vendor/lib/libcodec2_vndk.so
 
 # Memtrack
 -vendor/bin/hw/android.hardware.memtrack@1.0-service
