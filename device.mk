@@ -53,7 +53,6 @@ PRODUCT_PACKAGES += \
     android.hardware.cas@1.0.vendor \
     android.hardware.drm@1.0.vendor \
     android.hardware.graphics.mapper@2.0.vendor \
-    android.hardware.memtrack@1.0.vendor \
     android.hardware.broadcastradio@2.0.vendor \
     android.hardware.thermal@1.0.vendor \
     android.hardware.biometrics.face@1.0.vendor \
@@ -73,7 +72,6 @@ PRODUCT_PACKAGES += \
     android.hardware.cas@1.1.vendor \
     android.hardware.drm@1.1.vendor \
     android.hardware.drm@1.2.vendor \
-    android.hardware.memtrack@1.0.vendor \
     android.hardware.power.stats@1.0.vendor \
     android.hardware.thermal@2.0.vendor \
     android.hidl.allocator@1.0.vendor \
@@ -121,6 +119,10 @@ $(call soong_config_set,samsungUsbGadgetVars,gadget_name,musb-hdrc.0.auto)
 # RIL
 PRODUCT_PACKAGES += \
     secril_config_svc
+
+# Memtrack
+PRODUCT_PACKAGES += \
+    android.hardware.memtrack-service.samsung-mali
 
 # GNSS
 PRODUCT_PACKAGES += \
