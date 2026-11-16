@@ -206,11 +206,6 @@ vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc
 vendor/etc/init/vaultkeeper_common.rc
 vendor/etc/vintf/manifest/vaultkeeper_manifest.xml
 
-# CAS
--vendor/bin/hw/android.hardware.cas@1.2-service
-vendor/etc/init/android.hardware.cas@1.2-service.rc
-vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml
-
 # Display
 -vendor/bin/hw/android.hardware.graphics.allocator@4.0-service
 -vendor/bin/hw/android.hardware.graphics.composer@2.1-service

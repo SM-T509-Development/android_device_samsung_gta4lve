@@ -50,7 +50,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0.vendor \
     libavservices_minijail_vendor \
     android.hardware.bluetooth@1.1.vendor \
-    android.hardware.cas@1.0.vendor \
     android.hardware.drm@1.0.vendor \
     android.hardware.graphics.mapper@2.0.vendor \
     android.hardware.broadcastradio@2.0.vendor \
@@ -69,7 +68,6 @@ PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.camera.common@1.0.vendor \
     android.hardware.camera.device@1.0.vendor \
-    android.hardware.cas@1.1.vendor \
     android.hardware.drm@1.1.vendor \
     android.hardware.drm@1.2.vendor \
     android.hardware.power.stats@1.0.vendor \
