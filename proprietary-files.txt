@@ -207,15 +207,6 @@ vendor/etc/init/vaultkeeper_common.rc
 vendor/etc/vintf/manifest/vaultkeeper_manifest.xml
 
 # Display
--vendor/bin/hw/android.hardware.graphics.allocator@4.0-service
--vendor/bin/hw/android.hardware.graphics.composer@2.1-service
-vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc
-vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc
--vendor/lib64/android.hardware.graphics.composer@2.1-resources.so:vendor/lib64/android.hardware.graphics.composer@2.1-v30.so;FIX_SONAME|
--vendor/lib64/vendor.sprd.hardware.enhance@1.0.so
--vendor/lib/vendor.sprd.hardware.enhance@1.0.so
--vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so
--vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 -vendor/lib64/libomx_cabc_sprd.so
 -vendor/lib/libomx_cabc_sprd.so
 vendor/lib/libstagefright_omx_vendor.so
@@ -225,29 +216,44 @@ vendor/lib/libstagefright_omx_vendor.so
 -vendor/lib/libmemion.so
 -vendor/lib64/vendor.unisoc.hardware.power-V1-ndk_platform.so
 -vendor/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so
--vendor/lib64/hw/dpu.ums512.so
--vendor/lib/hw/dpu.ums512.so
--vendor/lib64/hw/gsp.ums512.so
--vendor/lib/hw/gsp.ums512.so
--vendor/lib64/hw/hwcomposer.ums512.so
--vendor/lib/hw/hwcomposer.ums512.so
--vendor/lib64/libhwc2on1adapter.so
--vendor/lib/libhwc2on1adapter.so
--vendor/lib64/libhwc2onfbadapter.so
+
 -vendor/lib64/egl/libGLES_mali.so;SYMLINK=vendor/lib64/libOpenCL.so,vendor/lib64/libOpenCL.so.1,vendor/lib64/libOpenCL.so.1.1,vendor/lib64/libOpenCL.so.1.2
 -vendor/lib/egl/libGLES_mali.so;SYMLINK=vendor/lib/libOpenCL.so,vendor/lib/libOpenCL.so.1,vendor/lib/libOpenCL.so.1.1,vendor/lib/libOpenCL.so.1.2
--vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-arm.so
--vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so
--vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-arm.so
--vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so
--vendor/lib/arm.graphics-V2-ndk_platform.so
--vendor/lib64/arm.graphics-V2-ndk_platform.so
--vendor/lib64/arm.graphics-V1-ndk.so
--vendor/lib64/arm.graphics-V1-ndk_platform.so
--vendor/lib64/arm.graphics-V2-ndk.so
--vendor/lib/arm.graphics-V1-ndk.so
--vendor/lib/arm.graphics-V1-ndk_platform.so
--vendor/lib/arm.graphics-V2-ndk.so
+
+# HWC - from gta8xx-user 14 RP1A.200720.012 X205XXS6DYG6 release-keys
+-vendor/bin/hw/android.hardware.graphics.allocator@4.0-service|ae0ea15fc3906c560a91d0210ca1fc63a8618f05
+vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
+-vendor/bin/hw/android.hardware.graphics.composer@2.3-service|f1b64057b61f3491c1d345bd53d1366c623d7809 ea23cd7baec783cea3734f3c2c131e5361075a32
+vendor/etc/init/android.hardware.graphics.composer@2.3-service.rc|42e94040e15fe82b55b28eff9704b705a1336010
+-vendor/lib64/android.hardware.graphics.composer@2.1-resources.so:vendor/lib64/android.hardware.graphics.composer@2.1-v30.so;FIX_SONAME|e14209ae070f050c4af1fd45002ed769adfad708 77b7cf1b886c6077a581faf86e3c5742db2364f3
+-vendor/lib64/android.hardware.graphics.composer@2.2-resources.so|7f5b4074c8d5e484004f752c925b5afe427ff95f
+-vendor/lib64/vendor.sprd.hardware.enhance@1.0.so|9a081149e3393bafc4595d055516e71ed834c8d1
+-vendor/lib/vendor.sprd.hardware.enhance@1.0.so|f5d7e70083356a0c22c3dbd408af673c1f232f13
+-vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so|6741e0d8841ce2c57ce8bf9190d6605774e504c4
+-vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so|df2419cd2207217cca57d73681f915bae395a18f
+-vendor/lib64/hw/dpu.ums512.so|fc82038af4119cfa7d42d8f559af8b68c8f99a85
+-vendor/lib/hw/dpu.ums512.so|2ff78a5444d15ca0e5e577ee42cf75381c575c8c
+-vendor/lib64/hw/gsp.ums512.so|df2cd949e0597591472d202a516e7901efe9fd30
+-vendor/lib/hw/gsp.ums512.so|07f902c67c874bb72fcc7bb897e83182a91c9f53
+-vendor/lib/hw/enhance.ums512.so|df90f799c7b91c944859495a48e28cc8d2f7e72d
+-vendor/lib64/hw/enhance.ums512.so|412efe32933ec0254d19e4a6b5ae6b18844b0c78
+-vendor/lib64/hw/hwcomposer.ums512.so|536deec0813d780d2234ea9b6987c42caf4e366f bc8d3575883d265bf635eeb21d20bc52eeb64861
+-vendor/lib/hw/hwcomposer.ums512.so|b60e9b01b1a0682ac0b047af6a34563f08dc046c 40d63b87a481e9e42e7b5accd245bf394b096fbe
+-vendor/lib64/libhwc2on1adapter.so|b5d0d3ab848444daee2ebe4a3cd0e79642b73530
+-vendor/lib/libhwc2on1adapter.so|89ff41f94c44b860bb56fbea0c468371c0a7fedc
+-vendor/lib64/libhwc2onfbadapter.so|f16d4010c1c29518da26e642584efe5105916384
+-vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|d9e801403a092e4438cb854d091fc63ce63d0f92
+-vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|a32af0ce1f50115e75f1cc5dead081fbbac17491
+-vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-arm.so|fe5ae11c9e9bd92db99aa6c8e0b646ffe639e170
+-vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so|e3681c2f272a51fa2ceb7c1de0b15adc84dc2d50
+-vendor/lib/arm.graphics-V2-ndk_platform.so|b7028b439a8d862af1bbea15a5f8b4146edeb76a
+-vendor/lib64/arm.graphics-V2-ndk_platform.so|d9806c6f5527750cd86fd747b3c7bc996c493fa2
+-vendor/lib64/arm.graphics-V1-ndk.so|00d099f161a7d386021cdb46699b82b203319801
+-vendor/lib64/arm.graphics-V1-ndk_platform.so|a37c4d0473f81241192cb1efad7947daf7c5fa94
+-vendor/lib64/arm.graphics-V2-ndk.so|08f9f805e76ef67e92873aef3262588e3a506fd7
+-vendor/lib/arm.graphics-V1-ndk.so|dcff26130ab3ea373d1854792c2e72bb7b4d7f42
+-vendor/lib/arm.graphics-V1-ndk_platform.so|ea24921bea57a1d9783777899deb386a3d71e072
+-vendor/lib/arm.graphics-V2-ndk.so|abf97af395cbfc8631fb35b3c8de8a4bd23dec57
 
 # DRM
 -vendor/bin/hw/android.hardware.drm@1.3-service.widevine
@@ -669,7 +675,6 @@ vendor/firmware/vaultkeeper.elf
 vendor/firmware/vdsp_firmware.bin
 vendor/firmware/warp_cadence.bin
 -vendor/lib/hw/awinic.audio.effect.so
--vendor/lib/hw/enhance.ums512.so
 -vendor/lib/libMNN.so
 -vendor/lib/libWhite_point_shift.so
 -vendor/lib/libae.so
@@ -696,7 +701,6 @@ vendor/firmware/warp_cadence.bin
 -vendor/lib/libsprdlsc.so
 -vendor/lib/libsprdscenedetect.so
 -vendor/lib/libtensorflowlite_c.so
--vendor/lib64/hw/enhance.ums512.so
 -vendor/lib64/libMNN.so
 -vendor/lib64/libWhite_point_shift.so
 -vendor/lib64/libae.so

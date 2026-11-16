@@ -47,7 +47,7 @@ function blob_fixup() {
                 "${2}"
             ;;
 
-        vendor/bin/hw/android.hardware.graphics.composer@2.1-service)
+        vendor/bin/hw/android.hardware.graphics.composer@2.3-service)
             [ -z "${2}" ] && return 0
 
             "${PATCHELF}" --replace-needed \
