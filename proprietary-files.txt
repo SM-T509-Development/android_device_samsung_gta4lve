@@ -250,11 +250,8 @@ vendor/lib/libstagefright_omx_vendor.so
 -vendor/lib/arm.graphics-V2-ndk.so
 
 # DRM
--vendor/bin/hw/android.hardware.drm@1.3-service.clearkey
 -vendor/bin/hw/android.hardware.drm@1.3-service.widevine
-vendor/etc/init/android.hardware.drm@1.3-service.clearkey.rc
 vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc
-vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.clearkey.xml
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml
 
 # Dumpstate
