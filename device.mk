@@ -47,6 +47,7 @@ PRODUCT_PACKAGES += \
     libxml2.vendor \
     libtinyxml \
     android.hardware.graphics.composer@2.1.vendor \
+    android.hardware.graphics.composer@2.2-resources.vendor \
     android.hardware.graphics.composer@2.3.vendor \
     android.hardware.graphics.mapper@4.0.vendor \
     libavservices_minijail_vendor \

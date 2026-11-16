@@ -226,7 +226,6 @@ vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088
 -vendor/bin/hw/android.hardware.graphics.composer@2.3-service|f1b64057b61f3491c1d345bd53d1366c623d7809 ea23cd7baec783cea3734f3c2c131e5361075a32
 vendor/etc/init/android.hardware.graphics.composer@2.3-service.rc|42e94040e15fe82b55b28eff9704b705a1336010
 -vendor/lib64/android.hardware.graphics.composer@2.1-resources.so:vendor/lib64/android.hardware.graphics.composer@2.1-v30.so;FIX_SONAME|e14209ae070f050c4af1fd45002ed769adfad708 77b7cf1b886c6077a581faf86e3c5742db2364f3
--vendor/lib64/android.hardware.graphics.composer@2.2-resources.so|7f5b4074c8d5e484004f752c925b5afe427ff95f
 -vendor/lib64/vendor.sprd.hardware.enhance@1.0.so|9a081149e3393bafc4595d055516e71ed834c8d1
 -vendor/lib/vendor.sprd.hardware.enhance@1.0.so|f5d7e70083356a0c22c3dbd408af673c1f232f13
 -vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so|6741e0d8841ce2c57ce8bf9190d6605774e504c4
