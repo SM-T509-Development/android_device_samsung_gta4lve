@@ -103,6 +103,10 @@ PRODUCT_PACKAGES += \
      android.hardware.drm@1.1.vendor \
      android.hardware.drm@1.2.vendor
 
+# Dumpstate
+PRODUCT_PACKAGES += \
+     android.hardware.dumpstate-service.example
+
 # Audio
 PRODUCT_PACKAGES += \
      libtinyalsa.vendor \
