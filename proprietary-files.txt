@@ -53,6 +53,8 @@ vendor/etc/usb_audio_policy_configuration.xml
 # Bluetooth
 -vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc
 vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc
+-vendor/lib64/libbt-vendor.so
+-vendor/lib/libbt-vendor.so
 
 # Camera
 -vendor/lib64/hw/camera.ums512.so
