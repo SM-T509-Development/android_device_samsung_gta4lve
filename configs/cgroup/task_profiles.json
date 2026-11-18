@@ -521,7 +521,7 @@
           "Params":
           {
             "Controller": "cpuset",
-            "Path": "system-background"
+            "Path": "surfaceflinger"
           }
         }
       ]
@@ -534,7 +534,7 @@
           "Params":
           {
             "Controller": "cpuset",
-            "Path": "system-background"
+            "Path": "surfaceflinger"
           }
         }
       ]
