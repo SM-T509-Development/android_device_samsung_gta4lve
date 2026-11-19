@@ -94,6 +94,9 @@ TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
 # EFS
 BOARD_ROOT_EXTRA_FOLDERS += efs
 
+# GMS
+-include vendor/lineage/config/BoardConfigReservedSize.mk
+
 # Platform
 TARGET_BOARD_PLATFORM := ums512
 
