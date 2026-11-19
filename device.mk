@@ -207,14 +207,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.passpoint.prebuilt.xml \
     android.hardware.wifi.prebuilt.xml
 
-# Rootdir
-PRODUCT_PACKAGES += \
-    log_to_csv.sh \
-    loading.sh \
-    para.sh \
-    total.sh \
-    install-recovery.sh \
-
 PRODUCT_PACKAGES += \
     fstab.P15945AA1 \
     init.P15945AA1.rc \

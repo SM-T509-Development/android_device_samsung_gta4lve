@@ -3,37 +3,6 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-// Init scripts
-sh_binary {
-    name: "log_to_csv.sh",
-    src: "bin/log_to_csv.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "loading.sh",
-    src: "bin/loading.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "para.sh",
-    src: "bin/para.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "total.sh",
-    src: "bin/total.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "install-recovery.sh",
-    src: "bin/install-recovery.sh",
-    vendor: true,
-}
-
 // Init configuration files
 prebuilt_etc {
     name: "init.P15945AA1.rc",
