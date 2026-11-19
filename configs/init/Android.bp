@@ -53,6 +53,33 @@ prebuilt_etc {
     vendor: true,
 }
 
+prebuilt_etc {
+    name: "init.recovery.P15945AA1.rc",
+    src: "init.recovery.P15945AA1.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.common.rc",
+    src: "init.recovery.common.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.samsung.rc",
+    src: "init.recovery.samsung.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "ueventd.P15945AA1.rc",
+    src: "ueventd.P15945AA1.rc",
+    vendor: true,
+}
+
 // fstab
 prebuilt_etc {
     name: "fstab.P15945AA1",
