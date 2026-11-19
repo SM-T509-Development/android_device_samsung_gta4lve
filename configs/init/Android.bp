@@ -6,49 +6,49 @@
 // Init configuration files
 prebuilt_etc {
     name: "init.P15945AA1.rc",
-    src: "etc/init.P15945AA1.rc",
+    src: "init.P15945AA1.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.P15945AA1.usb.rc",
-    src: "etc/init.P15945AA1.usb.rc",
+    src: "init.P15945AA1.usb.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.cali.rc",
-    src: "etc/init.cali.rc",
+    src: "init.cali.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.factorytest.rc",
-    src: "etc/init.factorytest.rc",
+    src: "init.factorytest.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.gta4lve.rc",
-    src: "etc/init.gta4lve.rc",
+    src: "init.gta4lve.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.storage.rc",
-    src: "etc/init.storage.rc",
+    src: "init.storage.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
     name: "init.md.rc",
-    src: "etc/init.md.rc",
+    src: "init.md.rc",
     sub_dir: "init",
     vendor: true,
 }
@@ -56,6 +56,6 @@ prebuilt_etc {
 // fstab
 prebuilt_etc {
     name: "fstab.P15945AA1",
-    src: "etc/fstab.P15945AA1",
+    src: "fstab.P15945AA1",
     vendor: true,
 }

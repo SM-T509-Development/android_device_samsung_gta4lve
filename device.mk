@@ -222,7 +222,7 @@ PRODUCT_PACKAGES += \
     ueventd.P15945AA1.rc \
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.P15945AA1:$(TARGET_COPY_OUT_RAMDISK)/fstab.P15945AA1
+    $(LOCAL_PATH)/configs/init/fstab.P15945AA1:$(TARGET_COPY_OUT_RAMDISK)/fstab.P15945AA1
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/cgroup/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \
