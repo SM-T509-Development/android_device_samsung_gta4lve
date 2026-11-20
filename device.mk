@@ -221,6 +221,11 @@ PRODUCT_PACKAGES += \
     init.md.rc \
     ueventd.P15945AA1.rc \
 
+# Overlays
+DEVICE_PACKAGE_OVERLAYS += \
+    $(LOCAL_PATH)/overlay \
+    $(LOCAL_PATH)/overlay-lineage
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/init/fstab.P15945AA1:$(TARGET_COPY_OUT_RAMDISK)/fstab.P15945AA1
 
