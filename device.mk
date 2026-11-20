@@ -175,8 +175,12 @@ PRODUCT_PACKAGES += \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.power-V1-ndk_platform.vendor \
     android.hardware.power.stats@1.0.vendor \
-    android.hardware.power-service.example \
+    android.hardware.power-service.pixel-libperfmgr \
     libfmq.vendor
+
+# Power hint
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/power/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json \
 
 # Light HAL
 PRODUCT_PACKAGES += \
@@ -236,7 +240,9 @@ PRODUCT_COPY_FILES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
-    hardware/samsung 
+    hardware/samsung \
+    hardware/google/interfaces \
+    hardware/google/pixel
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/samsung/gta4lve/gta4lve-vendor.mk)

@@ -55,3 +55,5 @@ persist.vendor.wcn.log_dest=0
 ro.vendor.ko.mount.point=/mnt/vendor
 ro.vendor.product.partitionpath=/dev/block/by-name/
 
+# Power HAL
+vendor.powerhal.disp.idle_support=0

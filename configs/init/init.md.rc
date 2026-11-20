@@ -386,6 +386,10 @@ on boot
     chown cameraserver system /sys/class/devfreq/scene-frequency/sprd-governor/scene_boost_dfs
 # device/sprd/mpool/module/memory/lmkd/main.rc
 # device/sprd/mpool/module/power/battery/battery.rc
+
+# Power HAL
+    setprop vendor.powerhal.init 1
+
 on post-fs-data
     mkdir /mnt/vendor/battery 0771 system root
     mkdir /mnt/vendor/battery/calibration_data 0770 system root
