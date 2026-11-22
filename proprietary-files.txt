@@ -291,8 +291,24 @@ vendor/etc/media_profiles_turnkey.xml
 vendor/etc/init/android.hardware.power.stats@1.0-service.rc
 vendor/etc/vintf/manifest/android.hardware.power.stats@1.0-service-mock.xml
 
-# Radio
--vendor/bin/hw/rild:vendor/bin/hw/rild_ums
+# RILD - from gta8xx-user 14 RP1A.200720.012 X205XXS6DYG6 release-keys
+vendor/bin/hw/rild|21ef592bc79f438d8a5b8e29d3bd6fee30620d4f
+vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_1_30.xml|e2822c850ae399e858dd4764b2ce565933b0a4fa
+vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_1_30.xml|964ffbc53b28efcfc8f510ca65c8fee7657e4d38
+-vendor/lib64/libril_sem.so|35c806e3e862327a5847ee2508a84d9e7568bc70
+-vendor/lib64/vendor.samsung.hardware.radio.bridge@2.0.so|f050325bd4dbb6008d4ba4b356b6d6bc8985ce37
+-vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so|2d281c514b21e0343808c69220ac38cb28c4b8d8
+-vendor/lib64/libfloatingfeature.so|73fdc8f7a55f2c9d8dfcfe8d95daa141d61f4df2
+-vendor/lib/libfloatingfeature.so|86f1663a5f770a2a138fd164e4f9f92e136073a6
+-vendor/lib64/libsec-ril.so|498c8c1b5bd58835cf45893bd5a50eeeddb72d39
+-vendor/lib64/libSemTelephonyProps.so|6bba236e6eafe4e8ccc47658779ae18776495c1b
+-vendor/lib64/libSemDataProps.so|dac22edc57e3c36ae0cea4ed1ef5a4c7a794e001
+-vendor/lib64/libengmode_client.so|eaa11b7ba9a0a79a5a13b9ccb535c580aaf94e5c
+-vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so|33b7e533f368c2a5742b578e589551a4c0ad3b21
+-vendor/lib64/libsemnativecarrierfeature.so|a689c476a72a331be2543c2232f1c822bbcc06ae
+-vendor/lib/libsemnativecarrierfeature.so|261ea0cd5bb3804761822f7858b186bfbd8bc8ad
+-vendor/lib64/libprotobuf-cpp-full-3.9.1.so|8b6e0205316e53ec45cf7d744988268a85e79fb8
+-vendor/lib/libprotobuf-cpp-full-3.9.1.so|ec0d0cf77d1c38d1a62c28167f3111482e5e2ff6
 
 # Thermal
 vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml

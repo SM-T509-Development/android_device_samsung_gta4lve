@@ -129,7 +129,16 @@ $(call soong_config_set,samsungUsbGadgetVars,gadget_name,musb-hdrc.0.auto)
 
 # RIL
 PRODUCT_PACKAGES += \
-    secril_config_svc
+    secril_config_svc \
+    vendor.samsung.hardware.radio@2.0.vendor \
+    vendor.samsung.hardware.radio@2.1.vendor \
+    vendor.samsung.hardware.radio@2.2.vendor \
+    android.hardware.radio.deprecated@1.0.vendor \
+    android.hardware.radio@1.5.vendor \
+    android.hardware.radio.config@1.2.vendor \
+    libhwbinder.vendor \
+    libsqlite.vendor \
+    libnetutils.vendor 
 
 # Memtrack
 PRODUCT_PACKAGES += \
