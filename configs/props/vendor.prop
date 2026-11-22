@@ -1,5 +1,6 @@
 # Bluetooth
 ro.bluetooth.a2dp_offload.supported=true
+bluetooth.core.le.vendor_capabilities.enabled=false
 
 # Display
 ro.opengles.version=196610
