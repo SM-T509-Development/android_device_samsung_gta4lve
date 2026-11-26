@@ -656,6 +656,10 @@ on property:sys.boot_completed=1
 # Freezer setup
 	write /dev/freezer/frozen/freezer.killable 1
 # device/sprd/mpool/module/performance/main.rc
+
+# Disable GPU HW overlays
+    exec -- /system/bin/service call SurfaceFlinger 1008 i32 1
+
 on boot
     chown media system /sys/kernel/hmp/boost
     chown system system /sys/kernel/hmp/boostpulse
