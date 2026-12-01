@@ -55,6 +55,7 @@ persist.vendor.wcn.log_dest=0
 # Misc
 ro.vendor.ko.mount.point=/mnt/vendor
 ro.vendor.product.partitionpath=/dev/block/by-name/
+ro.minui.default_rotation=ROTATION_RIGHT
 
 # Power HAL
 vendor.powerhal.disp.idle_support=0
