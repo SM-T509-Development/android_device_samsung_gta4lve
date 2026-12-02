@@ -294,14 +294,6 @@ vendor/etc/vintf/manifest/android.hardware.power.stats@1.0-service-mock.xml
 # Radio
 -vendor/bin/hw/rild:vendor/bin/hw/rild_ums
 
-# Sensors
--vendor/lib/libsensorndkbridge.so
--vendor/lib64/libsensorndkbridge.so
--vendor/lib/libkey.so
--vendor/lib64/libkey.so
--vendor/bin/hw/android.hardware.sensors@1.0-service
-vendor/etc/init/android.hardware.sensors@1.0-service.rc
-
 # Thermal
 vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.xml
 -vendor/lib64/vendor.sprd.hardware.thermal@1.0.so
@@ -317,6 +309,18 @@ vendor/etc/init/android.hardware.wifi@1.0-service.rc
 vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml
 -vendor/lib64/libwifi-hal.so
 -vendor/lib/libwifi-hal.so
+
+# Sensors
+-vendor/lib/libsensorndkbridge.so
+-vendor/lib64/libsensorndkbridge.so
+-vendor/lib/libkey.so
+-vendor/lib64/libkey.so
+-vendor/lib64/hw/sensors.ums512.so
+-vendor/lib/hw/sensors.ums512.so
+-vendor/lib64/libsensorsdrvcfg.so
+-vendor/lib/libsensorsdrvcfg.so
+-vendor/lib64/libsensorlistcfg.so
+-vendor/lib/libsensorlistcfg.so
 
 # Wi-Fi configs
 vendor/etc/wifi/p2p_supplicant_overlay.conf
@@ -782,16 +786,6 @@ vendor/etc/vintf/manifest/manifest_trusty.xml
 -vendor/lib/vendor.sprd.hardware.trusty@1.0.so
 -vendor/lib64/hw/vendor.sprd.hardware.trusty@1.0-impl.so
 -vendor/lib/hw/vendor.sprd.hardware.trusty@1.0-impl.so
-
-# Sensors
--vendor/lib64/hw/android.hardware.sensors@1.0-impl.so
--vendor/lib/hw/android.hardware.sensors@1.0-impl.so
--vendor/lib64/hw/sensors.ums512.so
--vendor/lib/hw/sensors.ums512.so
--vendor/lib64/libsensorsdrvcfg.so
--vendor/lib/libsensorsdrvcfg.so
--vendor/lib64/libsensorlistcfg.so
--vendor/lib/libsensorlistcfg.so
 
 # GNSS
 -vendor/bin/hw/vendor.samsung.hardware.gnss@2.0-service
