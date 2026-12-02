@@ -95,6 +95,11 @@ PRODUCT_PACKAGES += \
      android.hardware.gatekeeper@1.0.vendor \
      libgatekeeper.vendor 
 
+# Sensors
+PRODUCT_PACKAGES += \
+     android.hardware.sensors@1.0-service \
+     android.hardware.sensors@1.0-impl
+
 # DRM
 PRODUCT_PACKAGES += \
      android.hardware.drm-service.clearkey \
