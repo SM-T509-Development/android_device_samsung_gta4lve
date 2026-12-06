@@ -32,68 +32,7 @@ PRODUCT_CHARACTERISTICS := tablet
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-service \
     libkeymaster_messages.vendor \
-    libkeymaster_portable.vendor
-
-PRODUCT_PACKAGES += \
-    libbinder.vendor \
-    libexpat.vendor \
-    libhidltransport.vendor \
-    libsysutils.vendor \
-    libtrusty.vendor \
-    libdmabufheap.vendor \
-    libgralloctypes.vendor \
-    libdrm.vendor \
-    libxml2.vendor \
-    libtinyxml \
-    android.hardware.graphics.composer@2.1.vendor \
-    android.hardware.graphics.composer@2.2-resources.vendor \
-    android.hardware.graphics.composer@2.3.vendor \
-    android.hardware.graphics.mapper@4.0.vendor \
-    libavservices_minijail_vendor \
-    android.hardware.bluetooth@1.1.vendor \
-    android.hardware.graphics.mapper@2.0.vendor \
-    android.hardware.broadcastradio@2.0.vendor \
-    android.hardware.thermal@1.0.vendor \
-    android.hardware.biometrics.face@1.0.vendor \
-    android.hardware.media.c2@1.0.vendor \
-    android.hardware.media.c2@1.1.vendor \
-    libcodec2.vendor \
-    android.hardware.media.c2@1.1.vendor \
-    libstagefright_bufferpool@2.0.1.vendor \
-    libstagefright_bufferqueue_helper.vendor \
-    libhidlmemory.vendor \
-    libgui.vendor \
-    libion.vendor \
-    android.hidl.memory.token@1.0.vendor \
-    android.frameworks.sensorservice@1.0.vendor \
-    android.hardware.camera.common@1.0.vendor \
-    android.hardware.camera.device@1.0.vendor \
-    android.hardware.power.stats@1.0.vendor \
-    android.hardware.thermal@2.0.vendor \
-    android.hidl.allocator@1.0.vendor \
-    libhardware.vendor \
-    libnl.vendor \
-    libstagefright_xmlparser.vendor \
-    libpower.vendor \
-    libandroid_net.vendor \
-    android.system.suspend-V1-ndk.vendor \
-    android.hardware.audio@6.0.vendor \
-    android.hardware.audio@2.0.vendor \
-    android.hardware.audio.common@6.0.vendor \
-    android.hardware.audio.common@2.0.vendor \
-    android.hardware.audio.common-util.vendor \
-    android.hardware.audio@2.0-impl \
-    android.hardware.audio@6.0-impl \
-    libziparchive.vendor
-
-PRODUCT_COPY_FILES += \
-    prebuilts/vndk/v30/arm/arch-arm-armv7-a-neon/shared/vndk-core/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmedia_helper-v30.so \
-    prebuilts/vndk/v30/arm64/arch-arm64-armv8-a/shared/vndk-core/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmedia_helper-v30.so
-
-# GateKeeper
-PRODUCT_PACKAGES += \
-     android.hardware.gatekeeper@1.0.vendor \
-     libgatekeeper.vendor 
+    libkeymaster_portable.vendor 
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -102,10 +41,7 @@ PRODUCT_PACKAGES += \
 
 # DRM
 PRODUCT_PACKAGES += \
-     android.hardware.drm-service.clearkey \
-     android.hardware.drm@1.0.vendor \
-     android.hardware.drm@1.1.vendor \
-     android.hardware.drm@1.2.vendor
+     android.hardware.drm-service.clearkey
 
 # Dumpstate
 PRODUCT_PACKAGES += \
@@ -113,66 +49,33 @@ PRODUCT_PACKAGES += \
 
 # Audio
 PRODUCT_PACKAGES += \
-     libtinyalsa.vendor \
-     libtinycompress \
-     libalsautils
+     android.hardware.audio@2.0-impl \
+     android.hardware.audio@6.0-impl \
+     android.hardware.audio.effect@2.0-impl \
+     android.hardware.audio.effect@6.0-impl
 
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb-service.samsung \
-    android.hardware.usb@1.0.vendor \
-    android.hardware.usb@1.1.vendor \
-    android.hardware.usb@1.2.vendor \
-    android.hardware.usb@1.3.vendor 
+    android.hardware.usb-service.samsung
 
 $(call soong_config_set,samsungUsbGadgetVars,gadget_name,musb-hdrc.0.auto)
 
 # RIL
 PRODUCT_PACKAGES += \
-    secril_config_svc \
-    vendor.samsung.hardware.radio@2.0.vendor \
-    vendor.samsung.hardware.radio@2.1.vendor \
-    vendor.samsung.hardware.radio@2.2.vendor \
-    android.hardware.radio.deprecated@1.0.vendor \
-    android.hardware.radio@1.5.vendor \
-    android.hardware.radio.config@1.2.vendor \
-    libhwbinder.vendor \
-    libsqlite.vendor \
-    libnetutils.vendor 
+    secril_config_svc
 
 # Memtrack
 PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.samsung-mali
 
-# GNSS
-PRODUCT_PACKAGES += \
-    android.hardware.gnss@1.0.vendor \
-    android.hardware.gnss@1.1.vendor \
-    android.hardware.gnss@2.0.vendor \
-    android.hardware.gnss@2.1.vendor \
-    android.hardware.gnss.measurement_corrections@1.1.vendor \
-    android.hardware.gnss.measurement_corrections@1.1.vendor \
-    android.hardware.gnss.visibility_control@1.0.vendor 
-
 # Wi-Fi
 PRODUCT_PACKAGES += \
     hostapd \
-    wpa_supplicant \
-    android.hardware.wifi@1.0.vendor \
-    android.hardware.wifi@1.1.vendor \
-    android.hardware.wifi@1.2.vendor \
-    android.hardware.wifi@1.3.vendor \
-    android.hardware.wifi@1.4.vendor \
-    libkeystore-engine-wifi-hidl \
-    libkeystore-wifi-hidl \
-    libwifi-system-iface.vendor
+    wpa_supplicant
 
 # Camera
 PRODUCT_PACKAGES += \
-    android.hardware.camera.provider-service.samsung \
-    libjsoncpp.vendor \
-    libyuv.vendor \
-    libjpeg.vendor
+    android.hardware.camera.provider-service.samsung
 
 # Camera configuration
 PRODUCT_PACKAGES += \
@@ -185,10 +88,7 @@ PRODUCT_PACKAGES += \
 # Power HAL
 PRODUCT_PACKAGES += \
     android.hardware.power.stats@1.0-service.mock \
-    android.hardware.power-V1-ndk_platform.vendor \
-    android.hardware.power.stats@1.0.vendor \
-    android.hardware.power-service.pixel-libperfmgr \
-    libfmq.vendor
+    android.hardware.power-service.pixel-libperfmgr
 
 # Power hint
 PRODUCT_COPY_FILES += \
@@ -197,10 +97,6 @@ PRODUCT_COPY_FILES += \
 # Light HAL
 PRODUCT_PACKAGES += \
     android.hardware.light-service.samsung
-
-# Shims
-PRODUCT_PACKAGES += \
-    libui_shim.vendor
 
 # Permissions
 PRODUCT_PACKAGES += \

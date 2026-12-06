@@ -3,16 +3,6 @@
 # Audio
 vendor/bin/hw/android.hardware.audio.service
 vendor/etc/init/android.hardware.audio.service.rc
-vendor/lib64/hw/android.hardware.audio@2.0-impl.so
-vendor/lib64/hw/android.hardware.audio@6.0-impl.so
-vendor/lib/hw/android.hardware.audio@2.0-impl.so
-vendor/lib/hw/android.hardware.audio@6.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@2.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@2.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib64/android.hardware.audio.common@2.0-util.so
-vendor/lib/android.hardware.audio.common@6.0-util.so
 vendor/lib64/vendor.sprd.hardware.radio@1.0.so
 vendor/lib/vendor.sprd.hardware.radio@1.0.so
 vendor/lib/libalsa_utils.so
@@ -21,6 +11,16 @@ vendor/lib/libunisocpreprocessing.so
 vendor/lib/libtinycompress_util.so
 vendor/lib/libaudiomiscctl.so
 vendor/lib/libaudiodump.so
+vendor/lib64/hw/audio.bluetooth.default.so
+vendor/lib/hw/audio.bluetooth.default.so
+vendor/lib64/hw/audio.r_submix.default.so
+vendor/lib/hw/audio.r_submix.default.so
+vendor/lib/hw/audio.primary.default.so
+vendor/lib64/hw/audio.primary.default.so
+vendor/lib64/hw/audio.usb.default.so
+vendor/lib/hw/audio.usb.default.so
+vendor/lib64/libbluetooth_audio_session.so
+vendor/lib/libbluetooth_audio_session.so
 
 # Audio Firmware
 vendor/firmware/dsp_vbc
@@ -29,9 +29,7 @@ vendor/firmware/cvs
 
 # Audio (FX modules)
 vendor/lib/libHMT.so
-vendor/lib/lib_SoundAlive_3DPosition_ver202.so
 vendor/lib64/libHMT.so
-vendor/lib64/lib_SoundAlive_3DPosition_ver202.so
 
 # Audio configs
 vendor/etc/audio/sku_sprd/primary_audio_policy_configuration.xml
@@ -75,10 +73,12 @@ vendor/lib64/libsprdwarpadapter.so
 vendor/lib/libsprdwarpadapter.so
 vendor/lib64/libcambr.so
 vendor/lib/libcambr.so
-vendor/lib64/libcampm.so
-vendor/lib/libcampm.so
 vendor/lib64/libispalg.so
 vendor/lib/libispalg.so
+vendor/lib64/libcampm.so
+vendor/lib/libcampm.so
+vendor/lib64/liblsc.so
+vendor/lib/liblsc.so
 vendor/lib64/libjpeg_hw_sprd.so
 vendor/lib/libjpeg_hw_sprd.so
 vendor/lib64/libjpegenc_sw_sprd.so
@@ -116,6 +116,7 @@ vendor/lib64/libcamdfa.so
 vendor/lib64/libcamdrv.so
 vendor/lib64/libcamlpt.so
 vendor/lib64/libcamoem.so
+vendor/lib/libcamperf.so
 vendor/lib64/libcamperf.so
 vendor/lib64/libcamsensor.so
 vendor/lib64/libcppdrv.so
@@ -211,7 +212,6 @@ vendor/etc/vintf/manifest/vaultkeeper_manifest.xml
 # Display
 vendor/lib64/libomx_cabc_sprd.so
 vendor/lib/libomx_cabc_sprd.so
-vendor/lib/libstagefright_omx_vendor.so
 vendor/lib64/libpowerhal_cli.so
 vendor/lib/libpowerhal_cli.so
 vendor/lib64/libmemion.so
@@ -260,14 +260,14 @@ vendor/lib/arm.graphics-V2-ndk.so|abf97af395cbfc8631fb35b3c8de8a4bd23dec57
 vendor/bin/hw/android.hardware.drm@1.3-service.widevine
 vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml
+vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
+vendor/lib/libprotobuf-cpp-lite-3.9.1.so
+vendor/lib/libwvhidl.so
 
 # Gatekeeper
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty
 vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml
-
-# Keymaster
-vendor/lib64/libgrdm.so
 
 # Media (Dolby)
 vendor/etc/dolby/dax-default.xml
@@ -345,12 +345,6 @@ vendor/etc/wifi/wpa_supplicant.conf
 # Miscellaneous
 vendor/app/anc_face_unlock/anc_model_file
 vendor/app/anc_face_unlock/panorama_anc
-vendor/bin/hw/interfaces.factoryInterface@1.0-service
-
-vendor/bin/hw/vendor.samsung.hardware.hqm@1.0-service
-vendor/bin/hw/vendor.samsung.hardware.miscpower@2.0-service
-vendor/bin/hw/vendor.samsung.hardware.security.drk@2.0-service
-vendor/bin/hw/vendor.samsung.hardware.security.sem@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.broadcastradio@2.0-service
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.enhance@1.0-service
@@ -360,82 +354,18 @@ vendor/lib64/hw/vendor.sprd.hardware.wcn@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.wcn@1.0-impl.so
 vendor/lib64/libwcn-vendor.so
 vendor/lib/libwcn-vendor.so
-vendor/bin/power/backlight/readme
-vendor/bin/power/cpu/dvfs/readme
-vendor/bin/power/cpu/fix_freq/fix_cpu_freq
-vendor/bin/power/cpu/fix_freq/readme
-vendor/bin/power/cpu/hotplug/readme
-vendor/bin/power/cpu/lit_freq/lit_cpu_freq
-vendor/bin/power/cpu/lit_freq/readme
-vendor/bin/power/cpu/loading/cpu_loading
-vendor/bin/power/cpu/loading/readme
-vendor/bin/power/cpu/trans_table/cpu_trans_table
-vendor/bin/power/cpu/trans_table/readme
-vendor/bin/power/ddr/bm/tool/ddr_bm
-vendor/bin/power/ddr/bm/tool/ddr_bm_log
-vendor/bin/power/ddr/bm/tool/sharkl5Pro_cm4_disable_smart_light.bin
-vendor/bin/power/ddr/bm/readme
-vendor/bin/power/ddr/fix_freq/fix_ddr_freq
-vendor/bin/power/ddr/fix_freq/readme
-vendor/bin/power/ddr/loading/ddr_loading
-vendor/bin/power/ddr/loading/readme
-vendor/bin/power/ddr/trans_table/ddr_trans_table
-vendor/bin/power/ddr/trans_table/readme
-vendor/bin/power/frame/fps_sf
-vendor/bin/power/frame/readme
-vendor/bin/power/gpu/fix_freq/fix_gpu_freq
-vendor/bin/power/gpu/fix_freq/readme
-vendor/bin/power/gpu/loading/gpu_loading
-vendor/bin/power/gpu/loading/readme
-vendor/bin/power/gpu/trans_table/gpu_trans_table
-vendor/bin/power/gpu/trans_table/readme
-vendor/bin/power/interrupt/interrupt
-vendor/bin/power/interrupt/readme
-vendor/bin/power/loadings/readme
-vendor/bin/power/paras/tool/paras
-vendor/bin/power/paras/readme
-vendor/bin/power/tops/readme
-vendor/bin/power/tops/tops
-vendor/bin/power/total/readme
-vendor/bin/applypatch
-vendor/bin/audiodumpclient
 vendor/bin/btools
 vendor/bin/connmgr
 vendor/bin/connmgr_cli
 vendor/bin/cp_diskserver
 vendor/bin/cp_dump_dbg
 vendor/bin/create_factory_efs_file
-vendor/bin/dcxsrv
-vendor/bin/engpc
-vendor/bin/engpcctl
 vendor/bin/enhance_test
-vendor/bin/factorytest
 vendor/bin/flush_slog_modem
-vendor/bin/fsdbg_vendor
 vendor/bin/gpsd
-vendor/bin/hal.json
-vendor/bin/hwsim.json
-vendor/bin/hwsim_case.json
-vendor/bin/idlestat
-vendor/bin/iod
-vendor/bin/iwnpi
-vendor/bin/json1_default.json
 vendor/bin/modem_control
 vendor/bin/modem_ctrl_dbg
-vendor/bin/nhMonitorCtrl
-vendor/bin/oem.json
-vendor/bin/phasecheckserver
-vendor/bin/refnotify
-vendor/bin/rpmbserver
-vendor/bin/sprdstorageproxyd
-vendor/bin/srtd
-vendor/bin/storkd
-vendor/bin/systemDebuggerd
 vendor/bin/tee_rpc
-vendor/bin/tsupplicant
-vendor/bin/uniber
-vendor/bin/vendor.samsung.hardware.security.widevine.keyprov@1.0-service
-vendor/bin/wvkprov
 vendor/etc/audio_params/audio_params_ato/audio_pga.xml
 vendor/etc/audio_params/audio_params_ato/audio_process.xml
 vendor/etc/audio_params/audio_params_ato/audio_structure.xml
@@ -517,11 +447,6 @@ vendor/etc/init/storageproxyd_androidr_gp.rc
 vendor/etc/init/systemDebuggerd.rc
 vendor/etc/init/tee_rpc.rc
 vendor/etc/init/tsupplicant.rc
-vendor/etc/init/vendor.samsung.hardware.hqm@1.0-service.rc
-vendor/etc/init/vendor.samsung.hardware.miscpower@2.0-service.rc
-vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc
-vendor/etc/init/vendor.samsung.hardware.security.sem@1.0-service.rc
-vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc
 vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc
@@ -567,7 +492,6 @@ vendor/etc/seccomp_policy/mediaextractor_sec.policy
 vendor/etc/secnvm/k250a_00000200.img
 vendor/etc/sysconfig/partner-apex-vendor-allowlist.xml
 vendor/etc/vintf/manifest/manifest.xml
-vendor/etc/vintf/manifest/vendor.samsung.hardware.hqm@1.0-manifest.xml
 vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi.hostapd.xml
 vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi@2.0-service.xml
 vendor/etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml
@@ -606,7 +530,6 @@ vendor/etc/fstab.charge_mode
 vendor/etc/fstab.enableswap
 vendor/etc/fstab.factorytest
 vendor/etc/fstab.ramplus
-vendor/etc/hqm_device.xml
 vendor/etc/imsUserAgent.xml
 vendor/etc/mlogservice.conf
 vendor/etc/modem_cp_info.xml
@@ -690,7 +613,6 @@ vendor/firmware/txpwrctrl.cfg
 vendor/firmware/vaultkeeper.elf
 vendor/firmware/vdsp_firmware.bin
 vendor/firmware/warp_cadence.bin
-vendor/lib/hw/awinic.audio.effect.so
 vendor/lib/libMNN.so
 vendor/lib/libWhite_point_shift.so
 vendor/lib/libae.so
@@ -705,9 +627,6 @@ vendor/lib/libawb3.2.so
 vendor/lib/libdav1d.so
 vendor/lib/libdeflicker.so
 vendor/lib/libflash.so
-vendor/lib/liblsc.so
-vendor/lib/liblte.so
-vendor/lib/libnavcore.so
 vendor/lib/libpdalgo.so
 vendor/lib/libremosaic_wrapper.so
 vendor/lib/libremosaiclib.so
@@ -724,7 +643,6 @@ vendor/lib64/libae3.x.so
 vendor/lib64/libaf3.2.so
 vendor/lib64/libaftrigger.so
 vendor/lib64/libalsc3.2.so
-vendor/lib64/libanc_faceid.so
 vendor/lib64/libatm.so
 vendor/lib64/libawb.so
 vendor/lib64/libawb1.so
@@ -732,15 +650,11 @@ vendor/lib64/libawb3.2.so
 vendor/lib64/libdav1d.so
 vendor/lib64/libdeflicker.so
 vendor/lib64/libflash.so
-vendor/lib64/liblsc.so
-vendor/lib64/liblte.so
 vendor/lib64/libatci.so
 vendor/lib64/libiwnpi.so
 vendor/lib64/libkernelbootcp.trusty.so
 vendor/lib64/libsecnativefeature.so
 vendor/lib64/power.sprd.so
-vendor/lib64/vendor.samsung.hardware.miscpower@2.0.so
-vendor/lib64/vendor.samsung.hardware.security.drk@2.0.so
 vendor/lib64/libengbt.so
 vendor/lib64/libbt-sprd_suite.so
 vendor/lib/libbt-sprd_suite.so
@@ -749,7 +663,6 @@ vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
 vendor/lib64/vendor.sprd.hardware.wcn@1.0.so
 vendor/lib/libatci.so
-vendor/lib/libengpc_adapt.so
 vendor/lib/libiwnpi.so
 vendor/lib/libsecnativefeature.so
 vendor/lib/vendor.sprd.hardware.connmgr@1.0.so
@@ -764,7 +677,6 @@ vendor/lib64/libsprdlsc.so
 vendor/lib64/libsprdscenedetect.so
 vendor/lib64/libstork_shared.so
 vendor/lib64/libtensorflowlite_c.so
-vendor/lib64/libulk_ancbase.so
 vendor/media/audio_sample.pcm
 vendor/media/engtest_sample.pcm
 vendor/usr/idc/adaptive_ts.idc
@@ -785,12 +697,9 @@ vendor/etc/vintf/manifest/sec_c2_manifest_default.xml
 vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy
 vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy
 vendor/lib64/libSecC2ComponentStore.so
-vendor/lib64/libcodec2_hidl@1.0.so
-vendor/lib/libcodec2_hidl@1.0.so
-vendor/lib64/libcodec2_hidl@1.1.so
-vendor/lib/libcodec2_hidl@1.1.so
 vendor/lib64/libcodec2_vndk.so
 vendor/lib/libcodec2_vndk.so
+vendor/lib64/libavservices_minijail_vendor.so
 
 # Trusty
 vendor/bin/hw/vendor.sprd.hardware.trusty@1.0-service
@@ -819,6 +728,7 @@ vendor/lib/libsupl.so
 vendor/lib64/libsupl.so
 vendor/lib/liblcscp.so
 vendor/lib64/liblcscp.so
+vendor/lib64/liblte.so
 vendor/lib/liblcsagent.so
 vendor/lib64/liblcsagent.so
 
@@ -829,4 +739,10 @@ vendor/etc/enhance/bld.xml
 vendor/etc/enhance/cms.xml
 vendor/etc/enhance/flash.xml
 vendor/etc/enhance/gamma.xml
+
+
+# VNDK - from prebuilts/vndk/v30
+vendor/lib64/libmedia_helper-v30.so;FIX_SONAME|5fdf763a531be3239ac43c476d06ae5d9c8b06a6
+vendor/lib/libmedia_helper-v30.so;FIX_SONAME|b838e9c1357c6a6194a89b745d69f71782bd8191
+vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so|a5c8819263f4a290398694bbce986ae3946fc272
 
