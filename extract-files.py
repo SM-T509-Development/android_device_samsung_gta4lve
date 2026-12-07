@@ -42,6 +42,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/samsung.software.media.c2@1.0-service': blob_fixup()
         .add_needed('libui_shim.so')
         .add_needed('libbinder.so'),
+    (
+        'vendor/lib64/libcodec2_vndk.so',
+        'vendor/lib/libcodec2_vndk.so', 
+     ): blob_fixup()
+        .add_needed('libui_shim.so'),
     'vendor/bin/hw/android.hardware.graphics.composer@2.3-service': blob_fixup()
         .replace_needed(
             'android.hardware.graphics.composer@2.1-resources.so',
