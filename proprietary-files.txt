@@ -697,8 +697,8 @@ vendor/etc/vintf/manifest/sec_c2_manifest_default.xml
 vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy
 vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy
 vendor/lib64/libSecC2ComponentStore.so
-vendor/lib64/libcodec2_vndk.so
-vendor/lib/libcodec2_vndk.so
+vendor/lib64/libcodec2_vndk.so;MODULE_SUFFIX=_vendor
+vendor/lib/libcodec2_vndk.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libavservices_minijail_vendor.so
 
 # Trusty
