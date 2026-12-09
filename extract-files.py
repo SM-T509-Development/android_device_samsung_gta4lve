@@ -29,6 +29,7 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     'libcodec2_vndk': lib_fixup_vendor_suffix,
+    'android.hardware.power-V1-ndk_platform': lib_fixup_vendor_suffix,
 }  # fmt: skip
 
 blob_fixups: blob_fixups_user_type = {

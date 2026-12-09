@@ -745,4 +745,7 @@ vendor/etc/enhance/gamma.xml
 vendor/lib64/libmedia_helper-v30.so;FIX_SONAME|5fdf763a531be3239ac43c476d06ae5d9c8b06a6
 vendor/lib/libmedia_helper-v30.so;FIX_SONAME|b838e9c1357c6a6194a89b745d69f71782bd8191
 vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so|a5c8819263f4a290398694bbce986ae3946fc272
+vendor/lib64/android.hardware.power-V1-ndk_platform.so|563379acef5d9d5672a035b2c403688d0bf2630e;MODULE_SUFFIX=_vendor
+vendor/lib/android.hardware.power-V1-ndk_platform.so|09599019ac8a604eb9b4107c64e3906846e202aa;MODULE_SUFFIX=_vendor
+
 
