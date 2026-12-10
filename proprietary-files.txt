@@ -319,13 +319,6 @@ vendor/lib/vendor.sprd.hardware.thermal@2.0.so
 vendor/lib64/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so
 
-# Wi-Fi
-vendor/bin/hw/android.hardware.wifi@1.0-service
-vendor/etc/init/android.hardware.wifi@1.0-service.rc
-vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml
-vendor/lib64/libwifi-hal.so
-vendor/lib/libwifi-hal.so
-
 # Sensors
 vendor/lib/libsensorndkbridge.so
 vendor/lib64/libsensorndkbridge.so
@@ -447,7 +440,6 @@ vendor/etc/init/storageproxyd_androidr_gp.rc
 vendor/etc/init/systemDebuggerd.rc
 vendor/etc/init/tee_rpc.rc
 vendor/etc/init/tsupplicant.rc
-vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc
@@ -492,8 +484,6 @@ vendor/etc/seccomp_policy/mediaextractor_sec.policy
 vendor/etc/secnvm/k250a_00000200.img
 vendor/etc/sysconfig/partner-apex-vendor-allowlist.xml
 vendor/etc/vintf/manifest/manifest.xml
-vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi.hostapd.xml
-vendor/etc/vintf/manifest/vendor.samsung.hardware.wifi@2.0-service.xml
 vendor/etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml
 vendor/etc/wcn/bt_configure_pskey.ini
 vendor/etc/wcn/bt_configure_pskey_aa.ini
