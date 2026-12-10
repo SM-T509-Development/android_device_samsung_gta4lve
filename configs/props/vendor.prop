@@ -22,6 +22,9 @@ ro.surface_flinger.has_HDR_display=false
 ro.surface_flinger.has_wide_color_display=false
 ro.surface_flinger.max_frame_buffer_acquired_buffers=3
 
+# Boot Animation
+ro.bootanim.set_orientation_4619827259835644672=ORIENTATION_90
+
 # Radio
 ro.radio.noril=no
 
