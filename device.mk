@@ -70,8 +70,9 @@ PRODUCT_PACKAGES += \
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
-    hostapd \
-    wpa_supplicant
+    android.hardware.wifi-service \
+    wpa_supplicant \
+    hostapd
 
 # Camera
 PRODUCT_PACKAGES += \

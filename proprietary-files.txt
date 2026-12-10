@@ -331,6 +331,11 @@ vendor/lib/libsensorsdrvcfg.so
 vendor/lib64/libsensorlistcfg.so
 vendor/lib/libsensorlistcfg.so
 
+# Wi-Fi - from Infinix-X6525-user 13 TP1A.220624.014 230929V67 release-keys
+vendor/lib64/hw/libwifi-hal-unisoc.so|07428cee75a171ccea988432d0256bd0716957e6
+vendor/lib/hw/libwifi-hal-unisoc.so|c07890bbc465bac0d16f73d5b431e0687a69ae10
+vendor/etc/wifi/vendor_hals/unisoc_wifi_hal_arm64.xml|3a1935beff7d134733738733c88e265a5dae88b5
+
 # Wi-Fi configs
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant.conf

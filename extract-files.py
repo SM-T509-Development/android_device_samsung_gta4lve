@@ -62,6 +62,14 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/hw/android.hardware.audio@2.0-impl.so',
     ): blob_fixup()
         .add_needed('libmedia_helper-v30.so'),
+        'vendor/lib64/hw/libwifi-hal-unisoc.so': blob_fixup()
+        # shift wifi_hal_fn entries for the two *_v3 slots
+        .sig_replace('0B 75 01 F9 C0 03 5F D6',
+                     '0B 75 01 F9 A8 92 00 14')
+        .sig_replace('20 02 1F D6' + ' 00' * 56,
+                     '20 02 1F D6 09 41 0C 91 CA 08 80 52 2B 85 5F F8 2B 0D 00 F9 '
+                     '4A 05 00 71 A1 FF FF 54 2A AD 7F A9 2A 2D 00 A9 8A 00 00 10 '
+                     '0A 6D 00 F9 0A 79 00 F9 C0 03 5F D6 40 00 80 12 C0 03 5F D6'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

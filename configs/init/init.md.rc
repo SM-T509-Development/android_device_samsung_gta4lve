@@ -528,8 +528,8 @@ on init
     symlink /storage/usbdisk /mnt/usbdisk
 # @}
 # device/sprd/mpool/module/wcn/mfeature/kernel/kernel4.14/kernel4.14.rc
-on property:persist.vendor.eng.sprdwl=1
-	insmod ${ro.vendor.ko.mount.point}/socko/sprdwl_ng.ko
+on boot
+        insmod ${ro.vendor.ko.mount.point}/socko/sprdwl_ng.ko
 # device/sprd/mpool/module/wcn/main.rc
 on post-fs-data
     mkdir /mnt/vendor/wcn 0771 system root
