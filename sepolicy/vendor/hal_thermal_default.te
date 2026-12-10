@@ -1,0 +1,2 @@
+
+add_hwservice(hal_thermal_default, vendor_extthermal_hwservice)

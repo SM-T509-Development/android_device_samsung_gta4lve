@@ -1,0 +1,15 @@
+
+vendor_internal_prop(vendor_cpdiskserver_prop)
+
+vendor_internal_prop(vendor_audio_prop)
+
+vendor_internal_prop(vendor_camera_sensor_prop)
+
+vendor_internal_prop(vendor_wlan_fw_prop)
+
+vendor_internal_prop(vendor_multisim_prop)
+
+vendor_public_prop(vendor_camera_prop)
+vendor_internal_prop(vendor_bt_prop)
+
+vendor_internal_prop(vendor_ctl_cp_diskserver_prop)

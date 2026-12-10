@@ -1,0 +1,19 @@
+type hal_vaultkeeper_samsung_hwservice, hwservice_manager_type;
+
+type vendor_connmgr_hwservice, hwservice_manager_type;
+
+type vendor_enhance_hwservice, hwservice_manager_type;
+
+type vendor_extthermal_hwservice, hwservice_manager_type;
+
+type vendor_trusty_hwservice, hwservice_manager_type;
+
+type vendor_wcn_hwservice, hwservice_manager_type;
+
+type vendor_sehgnss_hwservice, hwservice_manager_type;
+
+type vendor_sehchannel_hwservice, hwservice_manager_type;
+
+type vendor_sehradio_hwservice, hwservice_manager_type;
+
+type vendor_sehbridge_hwservice, hwservice_manager_type;

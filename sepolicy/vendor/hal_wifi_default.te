@@ -1,0 +1,8 @@
+allow hal_wifi_default vendor_wifi_data_file:dir rw_dir_perms;
+allow hal_wifi_default vendor_wifi_data_file:file create_file_perms;
+
+set_prop(hal_wifi_default, vendor_wlan_fw_prop)
+
+allow hal_wifi_default self:udp_socket ioctl;
+
+allow hal_wifi_default prod_file:dir search;

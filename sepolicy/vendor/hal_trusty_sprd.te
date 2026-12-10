@@ -1,0 +1,9 @@
+type hal_trusty_sprd, domain;
+type hal_trusty_sprd_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_trusty_sprd)
+
+hwbinder_use(hal_trusty_sprd)
+get_prop(hal_trusty_sprd, hwservicemanager_prop)
+
+add_hwservice(hal_trusty_sprd, vendor_trusty_hwservice)

@@ -1,0 +1,19 @@
+type audio_pcm_device, dev_type;
+type sprd_misc_device, dev_type;
+type sprd_sensor_device, dev_type;
+type prodnv_block_device, dev_type;
+type efs_block_device, dev_type;
+
+type sprd_camera_device, dev_type;
+
+type sprd_nv_block_device, dev_type;
+
+type sprd_modem_block_device, dev_type;
+
+type sprd_wcn_block_device, dev_type;
+
+type sprd_debug_block_device, dev_type;
+
+type sprd_logo_block_device, dev_type;
+
+type sprd_miscdata_block_device, dev_type;

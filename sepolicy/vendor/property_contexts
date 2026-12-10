@@ -1,0 +1,23 @@
+ro.bootanim.set_orientation_  u:object_r:bootanim_config_prop:s0
+
+persist.vendor.cpdiskserver.             u:object_r:vendor_cpdiskserver_prop:s0
+
+persist.vendor.audio.boot_completed      u:object_r:vendor_audio_prop:s0
+
+vendor.cam.sensor.                       u:object_r:vendor_camera_sensor_prop:s0
+
+vendor.wlan.firmware.                    u:object_r:vendor_wlan_fw_prop:s0
+
+ro.vendor.multisim.                      u:object_r:vendor_multisim_prop:s0
+
+ro.multisim.                             u:object_r:vendor_multisim_prop:s0
+
+vendor.cam.                              u:object_r:vendor_camera_prop:s0
+persist.vendor.cam.                      u:object_r:vendor_camera_prop:s0
+persist.vendor.camera.                   u:object_r:vendor_camera_prop:s0
+
+vendor.wlan.driver.                      u:object_r:vendor_wlan_fw_prop:s0
+
+vendor.bluetooth_  u:object_r:vendor_bt_prop:s0
+
+ctl.start$vendor.cp_diskserver           u:object_r:vendor_ctl_cp_diskserver_prop:s0

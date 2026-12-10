@@ -1,0 +1,18 @@
+vendor.samsung.hardware.security.vaultkeeper::ISehVaultKeeper    u:object_r:hal_vaultkeeper_samsung_hwservice:s0
+
+vendor.sprd.hardware.connmgr::IConnmgr    u:object_r:vendor_connmgr_hwservice:s0
+
+vendor.sprd.hardware.enhance::IEnhance    u:object_r:vendor_enhance_hwservice:s0
+
+vendor.sprd.hardware.thermal::IExtThermal    u:object_r:vendor_extthermal_hwservice:s0
+
+vendor.sprd.hardware.trusty::ITrustyClientProvider    u:object_r:vendor_trusty_hwservice:s0
+
+vendor.sprd.hardware.wcn::IWcnVendorInterface    u:object_r:vendor_wcn_hwservice:s0
+
+vendor.samsung.hardware.gnss::ISehGnss    u:object_r:vendor_sehgnss_hwservice:s0
+
+vendor.samsung.hardware.radio.channel::ISehChannel    u:object_r:vendor_sehchannel_hwservice:s0
+
+vendor.samsung.hardware.radio::ISehRadio            u:object_r:vendor_sehradio_hwservice:s0
+vendor.samsung.hardware.radio.bridge::ISehBridge    u:object_r:vendor_sehbridge_hwservice:s0

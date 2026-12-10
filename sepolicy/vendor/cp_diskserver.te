@@ -1,0 +1,14 @@
+type cp_diskserver, domain;
+type cp_diskserver_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(cp_diskserver)
+
+allow cp_diskserver radio_device:chr_file rw_file_perms;
+
+set_prop(cp_diskserver, vendor_cpdiskserver_prop)
+
+wakelock_use(cp_diskserver)
+allow cp_diskserver proc_cmdline:file r_file_perms;
+
+allow cp_diskserver block_device:dir search;
+allow cp_diskserver sprd_nv_block_device:blk_file rw_file_perms;

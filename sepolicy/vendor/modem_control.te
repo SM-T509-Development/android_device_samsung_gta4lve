@@ -1,0 +1,25 @@
+type modem_control, domain;
+type modem_control_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(modem_control)
+
+allow modem_control radio_device:chr_file rw_file_perms;
+allow modem_control sprd_misc_device:chr_file rw_file_perms;
+allow modem_control proc_cmdline:file r_file_perms;
+allow modem_control block_device:dir search;
+allow modem_control self:global_capability_class_set { setuid setgid };
+
+wakelock_use(modem_control)
+allow modem_control tee_device:chr_file rw_file_perms;
+allow modem_control vendor_proc_ldinfo:file r_file_perms;
+
+allow modem_control { vendor_proc_cptl vendor_proc_pmic }:dir r_dir_perms;
+allow modem_control { vendor_proc_cptl vendor_proc_pmic }:file rw_file_perms;
+
+allow modem_control sprd_nv_block_device:blk_file rw_file_perms;
+allow modem_control sprd_modem_block_device:blk_file r_file_perms;
+
+allow modem_control property_socket:sock_file write;
+allow modem_control init:unix_stream_socket connectto;
+
+set_prop(modem_control, vendor_ctl_cp_diskserver_prop)

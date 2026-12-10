@@ -1,0 +1,14 @@
+allow hal_audio_default audio_pcm_device:chr_file rw_file_perms;
+
+allow hal_audio_default efs_file:dir search;
+allow hal_audio_default vendor_audio_data_file:dir rw_dir_perms;
+allow hal_audio_default vendor_audio_data_file:file create_file_perms;
+allow hal_audio_default vendor_audio_data_file:fifo_file create_file_perms;
+allow hal_audio_default prod_file:dir search;
+allow hal_audio_default vendor_sysfs_headset:dir search;
+allow hal_audio_default mnt_vendor_file:dir search;
+allow hal_audio_default modem_control:unix_stream_socket connectto;
+
+set_prop(hal_audio_default, vendor_audio_prop)
+
+allow hal_audio_default vendor_sysfs_headset:file r_file_perms;

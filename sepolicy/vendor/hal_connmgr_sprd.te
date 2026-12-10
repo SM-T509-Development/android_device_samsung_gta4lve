@@ -1,0 +1,9 @@
+type hal_connmgr_sprd, domain;
+type hal_connmgr_sprd_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_connmgr_sprd)
+
+hwbinder_use(hal_connmgr_sprd)
+get_prop(hal_connmgr_sprd, hwservicemanager_prop)
+
+add_hwservice(hal_connmgr_sprd, vendor_connmgr_hwservice)

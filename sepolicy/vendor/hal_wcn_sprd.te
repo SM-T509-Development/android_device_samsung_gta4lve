@@ -1,0 +1,9 @@
+type hal_wcn_sprd, domain;
+type hal_wcn_sprd_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_wcn_sprd)
+
+hwbinder_use(hal_wcn_sprd)
+get_prop(hal_wcn_sprd, hwservicemanager_prop)
+
+add_hwservice(hal_wcn_sprd, vendor_wcn_hwservice)

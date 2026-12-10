@@ -1,0 +1,9 @@
+allow kernel block_device:dir search;
+allow kernel prod_file:dir rw_dir_perms;
+allow kernel { prod_file battery_file }:file rw_file_perms;
+allow kernel battery_file:dir search;
+allow kernel battery_file:dir rw_dir_perms;
+allow kernel battery_file:file create_file_perms;
+
+allow kernel { sprd_wcn_block_device sprd_debug_block_device }:blk_file r_file_perms;
+allow kernel sprd_miscdata_block_device:blk_file rw_file_perms;

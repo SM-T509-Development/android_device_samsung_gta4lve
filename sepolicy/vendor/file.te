@@ -1,0 +1,32 @@
+type rild_data_file, file_type, data_file_type;
+type vendor_audio_data_file, file_type, data_file_type;
+type vendor_wifi_data_file, file_type, data_file_type;
+
+type vendor_sysfs_display, fs_type, sysfs_type;
+type vendor_sysfs_gnss, fs_type, sysfs_type;
+type vendor_sysfs_headset, fs_type, sysfs_type;
+type vendor_sysfs_iio, fs_type, sysfs_type;
+type vendor_sysfs_sensorhub, fs_type, sysfs_type;
+
+type prod_file, file_type;
+type battery_file, file_type;
+type sensorhub_data_file, file_type;
+type cali_save_file, file_type;
+
+type vendor_proc_reserve_space, fs_type, proc_type;
+type vendor_proc_swappiness, fs_type, proc_type;
+type vendor_proc_last_kmsg, fs_type, proc_type;
+type vendor_proc_ldinfo, fs_type, proc_type;
+
+type vendor_gnss_data_file, file_type, data_file_type;
+type vendor_sysfs_tsp, fs_type, sysfs_type;
+type vendor_sysfs_fwpath, fs_type, sysfs_type;
+type vendor_proc_cptl, fs_type, proc_type;
+type vendor_proc_pmic, fs_type, proc_type;
+
+allow { vendor_proc_cptl vendor_proc_pmic vendor_proc_ldinfo vendor_proc_reserve_space vendor_proc_swappiness vendor_proc_last_kmsg } proc:filesystem associate;
+
+type vendor_camera_data_file, file_type, data_file_type;
+type vendor_sysfs_devfreq, fs_type, sysfs_type;
+type vendor_sysfs_bt, fs_type, sysfs_type;
+type vendor_mediadrm_data_file, file_type, data_file_type;

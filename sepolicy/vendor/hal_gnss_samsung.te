@@ -1,0 +1,18 @@
+type hal_gnss_samsung, domain;
+type hal_gnss_samsung_exec, exec_type, vendor_file_type, file_type;
+
+hal_server_domain(hal_gnss_samsung, hal_gnss)
+init_daemon_domain(hal_gnss_samsung)
+
+allow hal_gnss_samsung gnss_device:chr_file rw_file_perms;
+allow hal_gnss_samsung vendor_sysfs_gnss:dir r_dir_perms;
+allow hal_gnss_samsung vendor_sysfs_gnss:file rw_file_perms;
+
+add_hwservice(hal_gnss_samsung, vendor_sehgnss_hwservice)
+
+allow hal_gnss_samsung { connmgr gpsd }:unix_stream_socket connectto;
+allow hal_gnss_samsung radio_device:chr_file rw_file_perms;
+allow hal_gnss_samsung vendor_gnss_data_file:dir rw_dir_perms;
+allow hal_gnss_samsung vendor_gnss_data_file:file create_file_perms;
+
+allow hal_gnss_samsung prod_file:dir search;

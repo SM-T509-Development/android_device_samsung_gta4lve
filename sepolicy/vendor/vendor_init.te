@@ -1,0 +1,12 @@
+allow vendor_init sysfs:lnk_file setattr;
+
+get_prop(vendor_init, vts_status_prop)
+set_prop(vendor_init, bootanim_config_prop)
+
+allow vendor_init prod_file:dir { search setattr };
+allow vendor_init { vendor_proc_reserve_space vendor_proc_swappiness }:file w_file_perms;
+
+allow vendor_init self:global_capability_class_set sys_module;
+allow vendor_init vendor_file:system module_load;
+allow vendor_init { mnt_vendor_file prod_file }:dir search;
+

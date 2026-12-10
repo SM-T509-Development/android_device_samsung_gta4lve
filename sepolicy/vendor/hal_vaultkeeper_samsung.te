@@ -1,0 +1,10 @@
+type hal_vaultkeeper_samsung, domain;
+type hal_vaultkeeper_samsung_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_vaultkeeper_samsung)
+
+hwbinder_use(hal_vaultkeeper_samsung)
+get_prop(hal_vaultkeeper_samsung, hwservicemanager_prop)
+add_hwservice(hal_vaultkeeper_samsung, hal_vaultkeeper_samsung_hwservice)
+
+allow hal_vaultkeeper_samsung tee_device:chr_file rw_file_perms;

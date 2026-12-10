@@ -1,0 +1,16 @@
+type hal_enhance_sprd, domain;
+type hal_enhance_sprd_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_enhance_sprd)
+
+hwbinder_use(hal_enhance_sprd)
+get_prop(hal_enhance_sprd, hwservicemanager_prop)
+
+allow hal_enhance_sprd vendor_sysfs_display:dir search;
+r_dir_file(hal_enhance_sprd, vendor_sysfs_display)
+
+add_hwservice(hal_enhance_sprd, vendor_enhance_hwservice)
+
+allow hal_enhance_sprd mnt_vendor_file:dir search;
+allow hal_enhance_sprd prod_file:dir search;
+allow hal_enhance_sprd prod_file:file { rw_file_perms setattr };

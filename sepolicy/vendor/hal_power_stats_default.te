@@ -1,0 +1,2 @@
+r_dir_file(hal_power_stats_default, vendor_sysfs_iio)
+r_dir_file(hal_power_stats_default, vendor_sysfs_sensorhub)
